@@ -1,6 +1,6 @@
 # Week 4: XML vs JSON comparison
 
-Team members: ___6722011___________________ , __6726066___________________ , ______________________
+Team members: ___6722011_KHIN BHONE WAI , __6726066_AUNG MYAT OO GYAW , ______________________
 
 Open `patients.xml` (Week 3 format) and `patients.json` (this week) side by side. Both files describe the same two fictional patients. Replace each `___` with your answer, then commit with the message `Complete XML vs JSON comparison`.
 
